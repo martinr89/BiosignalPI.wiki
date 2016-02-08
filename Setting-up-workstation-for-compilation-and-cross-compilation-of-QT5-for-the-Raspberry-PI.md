@@ -2,7 +2,7 @@ This guide is a modified version of the following article
 <http://www.ics.com/blog/building-qt-5-raspberry-pi>
 with help from
 <http://stackoverflow.com/questions/19162072/installing-raspberry-pi-cross-compiler>
-pdf-copies of the articles can be found in the Miscellaneous folder.
+copies of the html-pages can be found in the Miscellaneous folder.
 
 
 ##Setting up a cross-compilation toolchain
